@@ -1,0 +1,6 @@
+{
+  "name": "DeployCore - JWT Auth & Control Panel",
+  "description": "Vercel-inspired developer security control panel with JWT auth management, production metrics, token inspection, and style guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

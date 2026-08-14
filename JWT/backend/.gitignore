@@ -1,0 +1,13 @@
+# Backend Dependencies & Output
+node_modules/
+dist/
+*.log
+
+# Environment & Private Key Secrets
+.env
+keys/private.pem
+
+# Test Files
+*.test.ts
+*.spec.ts
+src/*.test.ts

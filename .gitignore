@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build & Output
+dist/
+build/
+.output/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+JWT/backend/.env
+JWT/UIUX/.env
+
+# Private Cryptographic Keys (auto-generated on boot if missing)
+JWT/backend/keys/private.pem
+
+# Logs & Temporary Files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Test Files
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+JWT/backend/src/*.test.ts
+
+# User-Specified Exclusions
+prompts/
+JWT/UIUX/src/components/StyleGuideView.tsx
+

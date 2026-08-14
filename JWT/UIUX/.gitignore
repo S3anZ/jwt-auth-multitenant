@@ -1,0 +1,13 @@
+# UIUX Dependencies & Output
+node_modules/
+dist/
+.env
+
+# Test Files
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# User Excluded Components
+src/components/StyleGuideView.tsx
